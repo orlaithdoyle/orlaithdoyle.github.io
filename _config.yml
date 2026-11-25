@@ -48,7 +48,7 @@ menu:
     link: /faq.html
 
 # ---- You can ignore everything below this line ----
-url: https://orlaithdoyle.github.io
+url: https://orlaithdoyle.ie
 plugins:
   - jekyll-sitemap
 markdown: kramdown
