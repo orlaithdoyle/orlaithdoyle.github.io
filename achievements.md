@@ -17,6 +17,8 @@ title: Achievements
 
 ## Presentations and outreach
 
+- Earth observation expert mentoring teams at the CASSINI Hackathon Ireland (EU Space, theme "Peace and Resilience"), National College of Ireland, Dublin, November 2026
+- Panellist, "From Curiosity to Career", Network Ireland Galway Women in STEM event, 2026
 - Poster presentation of my Biomass internship research, UCD School of Physics poster session, August 2026 ([poster, PDF](files/Doyle_Biomass_Internship_Poster_2026.pdf))
 - Technical expert supporting school teams at ESA's CanSat event, ESTEC, 2026
 - ESA school outreach visits across Ireland, 2026

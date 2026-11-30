@@ -36,6 +36,8 @@ For recruiters, a [one-page profile (PDF)](files/Orlaith_Doyle_Profile.pdf) summ
 
 ## Recently
 
+- Earth observation expert at the CASSINI Hackathon Ireland, National College of Ireland, Dublin (November 2026)
+- Panellist on "From Curiosity to Career" at Network Ireland Galway's Women in STEM event (2026)
 - Completed my Earth observation internship on Biomass at ESA ESTEC (October 2026)
 - Published my internship code on [GitHub](https://github.com/orlaithdoyle/Biomass_ocean)
 - Graduated from UCD with an MSc in Space Science and Technology, First Class Honours
