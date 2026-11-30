@@ -23,3 +23,8 @@ title: Achievements
 - Technical expert supporting school teams at ESA's CanSat event, ESTEC, 2026
 - ESA school outreach visits across Ireland, 2026
 - Public observing nights with Astronomy Ireland, 2016 to 2018
+
+<div class="pair">
+<figure><a href="photos/cassini-hackathon-expert.jpg"><img src="photos/cassini-hackathon-expert.jpg" alt="CASSINI Hackathon Ireland Meet our Experts page listing Orlaith Doyle as Earth Observation Expert"></a><figcaption>Listed as an Earth observation expert for the CASSINI Hackathon Ireland.</figcaption></figure>
+<figure><a href="photos/women-in-stem-panel.jpg"><img src="photos/women-in-stem-panel.jpg" alt="Network Ireland Galway Women in STEM poster for Panel 4, From Curiosity to Career, featuring Orlaith Doyle"></a><figcaption>Speaker on the "From Curiosity to Career" panel, Network Ireland Galway Women in STEM.</figcaption></figure>
+</div>

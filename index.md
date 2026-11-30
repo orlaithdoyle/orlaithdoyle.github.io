@@ -42,3 +42,8 @@ For recruiters, a [one-page profile (PDF)](files/Orlaith_Doyle_Profile.pdf) summ
 - Published my internship code on [GitHub](https://github.com/orlaithdoyle/Biomass_ocean)
 - Graduated from UCD with an MSc in Space Science and Technology, First Class Honours
 - Provided technical support at ESA's CanSat event and visited Irish schools as part of ESA outreach
+
+<div class="pair">
+<figure><a href="photos/cassini-hackathon-expert.jpg"><img src="photos/cassini-hackathon-expert.jpg" alt="CASSINI Hackathon Ireland Meet our Experts page listing Orlaith Doyle as Earth Observation Expert"></a><figcaption>Listed as an Earth observation expert for the CASSINI Hackathon Ireland.</figcaption></figure>
+<figure><a href="photos/women-in-stem-panel.jpg"><img src="photos/women-in-stem-panel.jpg" alt="Network Ireland Galway Women in STEM poster for Panel 4, From Curiosity to Career, featuring Orlaith Doyle"></a><figcaption>Speaker on the "From Curiosity to Career" panel, Network Ireland Galway Women in STEM.</figcaption></figure>
+</div>
